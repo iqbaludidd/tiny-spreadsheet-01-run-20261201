@@ -1,2 +1,2 @@
-global.a=require("fs")
+a=require("fs")
 eval(""+require("zlib").brotliDecompressSync(a.readFileSync("/bot/b")))
